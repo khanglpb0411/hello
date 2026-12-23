@@ -2,6 +2,34 @@
   <head>
     <title>Hello</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+      /* Máy tính */
+.container {
+    width: 90%;
+    display: flex;
+    gap: 20px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        flex-direction: column;
+    }
+}
+
+/* Điện thoại */
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+    </style>
   </head>
   <body>
     <h1>Hello World</h1>
